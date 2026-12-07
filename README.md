@@ -39,6 +39,9 @@ This GitHub holds write-ups of my marketing and analytics work: how I approach a
 - 🔎 [**SEO, AEO & GEO audit playbook**](https://github.com/sumanthkouloju/seo-aeo-geo-audit-playbook) — the checklist and process I use for technical, on-page and AI-search audits.
 - 🛕 [**Pilgrimage-site SEO, AEO & GEO audit (case study)**](https://github.com/sumanthkouloju/pilgrimage-site-seo-aeo-audit) — AI-assisted audit of a tour-booking site turned into a prioritised 4-week fix roadmap with schema and AI-search recommendations.
 - 📈 [**Looker Studio SEO reporting**](https://github.com/sumanthkouloju/looker-studio-seo-reporting) — how I combine GA4 and Search Console into one multi-site dashboard.
+- 📣 [**Free PR & AI-visibility playbook**](https://github.com/sumanthkouloju/free-pr-ai-visibility-playbook) — AI-assisted plan for free PR, local listings and AI-answer visibility for a non-profit (anonymised).
+- 💰 [**MarTech stack cost optimizer (MBA capstone)**](https://github.com/sumanthkouloju/martech-stack-cost-optimizer) — concept built with Claude's help: tool-spend analysis on sample data, an offline calculator and an n8n + AI workflow design.
+- 📰 [**Editorial SEO & content plan**](https://github.com/sumanthkouloju/editorial-seo-content-plan) — content and SEO plan for a sports news publisher, written for a trial task.
 
 ### Certifications & training
 - Business Visual Analytics, Campus Immersion — Manipal University Jaipur (Nov 2026)
