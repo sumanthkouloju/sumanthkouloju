@@ -21,6 +21,10 @@ This GitHub holds write-ups of my marketing and analytics work: how I approach a
 | Digital Marketing Associate | 98thPercentile (EdTech), remote | Nov 2024 – Mar 2026 |
 | Digital Marketing Executive | 98thPercentile | Nov 2023 – Oct 2024 |
 | Marketing Intern | 98thPercentile | Jul 2023 – Oct 2023 |
+| Social Media Marketing Intern | Grow by Little, Hyderabad | Jul 2022 – Aug 2022 |
+| Marketing Intern | Younity | Jul 2022 – Aug 2022 |
+
+*Internships (2022):* at Grow by Little I created and scheduled Instagram and LinkedIn posts and engaged followers; at Younity I promoted courses to students through WhatsApp and personal outreach, converting 10–15 enrolments.
 
 ### Skills by channel
 | Channel | What I do |
