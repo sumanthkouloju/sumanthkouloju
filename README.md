@@ -37,6 +37,7 @@ This GitHub holds write-ups of my marketing and analytics work: how I approach a
 ### Featured work
 - 📊 [**HR Attrition Analytics Dashboard (Power BI)**](https://github.com/sumanthkouloju/hr-attrition-powerbi-dashboard) — DAX attrition measure, six visuals, four slicers; co-presented at MUJ's Business Visual Analytics immersion (Nov 2026).
 - 🔎 [**SEO, AEO & GEO audit playbook**](https://github.com/sumanthkouloju/seo-aeo-geo-audit-playbook) — the checklist and process I use for technical, on-page and AI-search audits.
+- 🛕 [**Pilgrimage-site SEO, AEO & GEO audit (case study)**](https://github.com/sumanthkouloju/pilgrimage-site-seo-aeo-audit) — AI-assisted audit of a tour-booking site turned into a prioritised 4-week fix roadmap with schema and AI-search recommendations.
 - 📈 [**Looker Studio SEO reporting**](https://github.com/sumanthkouloju/looker-studio-seo-reporting) — how I combine GA4 and Search Console into one multi-site dashboard.
 
 ### Certifications & training
